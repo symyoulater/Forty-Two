@@ -41,7 +41,7 @@ jobs:
           prerelease: ${{ steps.ver.outputs.beta }}
           make_latest: ${{ steps.ver.outputs.beta == 'true' && 'false' || 'true' }}
           body: |
-            ${{ steps.ver.outputs.beta == 'true' && '**This is a beta.** It may have problems. To get betas automatically, tick **Get beta versions** in the app's Settings.' || '' }}
+            ${{ steps.ver.outputs.beta == 'true' && '**This is a beta.** It may have problems. To get betas automatically, tick **Get beta versions** in the app''s Settings.' || '' }}
 
             Download **BridgeOfDeath-Setup-${{ steps.ver.outputs.version }}.exe** below and run it. If you already have Bridge of Death, **Check for updates** in its Settings installs this for you.
 

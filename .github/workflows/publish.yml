@@ -26,6 +26,14 @@ jobs:
           else
             echo "beta=false" >> "$GITHUB_OUTPUT"; echo "label=$v" >> "$GITHUB_OUTPUT"
           fi
+      - name: Join the installer pieces
+        run: |
+          v=${{ steps.ver.outputs.version }}
+          if ls MostlyHarmless-Setup-$v.exe.part-* >/dev/null 2>&1; then
+            cat $(ls MostlyHarmless-Setup-$v.exe.part-* | sort) > MostlyHarmless-Setup-$v.exe
+            rm MostlyHarmless-Setup-$v.exe.part-*
+          fi
+          ls -l MostlyHarmless-Setup-*.exe
       - name: Main's latest commit
         id: main
         run: |

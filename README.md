@@ -1,13 +1,17 @@
-# Mostly Harmless
+<p align="center"><img src="branding/lockup-on-dark.png" alt="Forty-Two" width="640"></p>
 
-An AI bridge crew for Elite Dangerous, by Riminal. Hands-free, cheerfully unarmed, and full of opinions.
+# Forty-Two
 
-Two original crew members talk to you over the intercom while you fly: Flight Lieutenant Ginny Throttle, a co-pilot with a filthy laugh, and Science Officer Cornelius Vane, who is bone dry. They listen to you through your microphone, follow what's happening in the game, answer in their own voices, and can work your ship's controls using your own key bindings. Anything risky, such as weapons or ejecting cargo, always needs your spoken yes first.
+An AI bridge crew for Elite Dangerous, by Riminal. Hands-free, mostly harmless, and full of opinions.
+
+Flight Lieutenant Ginny Throttle, an original co-pilot with a filthy laugh, talks to you over the intercom while you fly. She listens through your microphone, follows what's happening in the game, answers in a natural voice, and works your ship, SRV and suit using your own key bindings. Anything risky, such as weapons or ejecting cargo, always needs your spoken yes first.
+
+On stream she answers chat when it mentions her, saves clips of the big moments, and writes YouTube chapters when you wrap up.
 
 ## Install
 
-Download the newest **MostlyHarmless-Setup** file from [Releases](../../releases) and run it. After that, **Check for updates** in the app's Settings keeps it up to date.
+Download the newest **FortyTwo-Setup** file from [Releases](../../releases) and run it. After that, **Check for updates** in the app's Settings keeps it up to date.
 
-You'll need your own Anthropic API key for the crew's brain. Speech recognition and the voices run on your own PC.
+The crew's brain is either your own Anthropic API key or a free model that runs on your graphics card. Speech recognition and the voices run on your own PC.
 
-Mostly Harmless is an independent fan project and isn't affiliated with Frontier Developments.
+Forty-Two (formerly Mostly Harmless) is an independent fan project and isn't affiliated with Frontier Developments.

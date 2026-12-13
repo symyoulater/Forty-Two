@@ -12,6 +12,6 @@ On stream she answers chat when it mentions her, saves clips of the big moments,
 
 Download the newest **FortyTwo-Setup** file from [Releases](../../releases) and run it. After that, **Check for updates** in the app's Settings keeps it up to date.
 
-The crew's brain is either your own Anthropic API key or a free model that runs on your graphics card. Speech recognition and the voices run on your own PC.
+The crew's brain is Claude (Haiku), using your own Anthropic API key, so your graphics card is left to the game. Speech recognition and the voices run on your own PC.
 
 Forty-Two (formerly Mostly Harmless) is an independent fan project and isn't affiliated with Frontier Developments.

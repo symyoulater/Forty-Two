@@ -4,7 +4,7 @@
 
 An AI bridge crew for Elite Dangerous, by Riminal. Hands-free, mostly harmless, and full of opinions.
 
-Flight Lieutenant Ginny Throttle, an original co-pilot with a filthy laugh, talks to you over the intercom while you fly. She listens through your microphone, follows what's happening in the game, answers in a natural voice, and works your ship, SRV and suit using your own key bindings. Anything risky, such as weapons or ejecting cargo, always needs your spoken yes first.
+Flight Lieutenant Ginny Lister, an original co-pilot with a filthy laugh, talks to you over the intercom while you fly. She listens through your microphone, follows what's happening in the game, answers in a natural voice, and works your ship, SRV and suit using your own key bindings. Anything risky, such as weapons or ejecting cargo, always needs your spoken yes first.
 
 On stream she answers chat when it mentions her, saves clips of the big moments, and writes YouTube chapters when you wrap up.
 
